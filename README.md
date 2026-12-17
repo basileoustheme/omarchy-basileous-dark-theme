@@ -7,7 +7,7 @@ A dark theme for [Omarchy](https://omarchy.org/) built on the Basileous palette:
 ## Install
 
 ```bash
-omarchy theme install https://github.com/afterdamage/omarchy-basileous-dark-theme
+omarchy theme install https://github.com/basileoustheme/omarchy-basileous-dark-theme
 ```
 
 Applying the theme sets its wallpaper, `backgrounds/0-ridge.webp`, a mountain ridge drawn from the theme's own palette.
